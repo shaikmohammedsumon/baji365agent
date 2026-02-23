@@ -82,7 +82,7 @@
             </div>
 
             <div class="w-10 h-10 bg-black rounded-full flex justify-center items-center">
-                <a class="elementor-icon text-white w-5 h-5" href="">
+                <a class="elementor-icon text-white w-5 h-5" href="" id="sideBarNev">
                     <svg aria-hidden="true" class="w-full h-full" viewBox="0 0 512 512"
                         xmlns="http://www.w3.org/2000/svg" fill="currentColor">
                         <path
@@ -345,6 +345,51 @@
     </section>
     <!-- content section  -->
 
+
+    <!-- model  -->
+    <!-- Overlay -->
+    <div id="overlay" class="fixed inset-0 bg-black/50 opacity-0 invisible transition-opacity duration-300"></div>
+
+    <!-- Sidebar -->
+    <div id="sidebar" class="fixed top-0 left-0 h-full w-64 bg-white shadow-lg
+            transform -translate-x-full transition-transform duration-300">
+        <div class="flex justify-between items-center border-b p-4">
+            <div class=" font-bold ">
+                <div class="flex itemss-center">
+                    <img src="./asset/velki.png" alt="" class="w-30 h-full py-2">
+                </div>
+            </div>
+            <div class="text-red-800 font-bold" id="closeSidebar">X</div>
+        </div>
+
+        <ul class="p-4 space-y-2">
+            <li><a href="#" class="block hover:text-blue-500">Dashboard</a></li>
+            <li><a href="#" class="block hover:text-blue-500">Profile</a></li>
+            <li><a href="#" class="block hover:text-blue-500">Settings</a></li>
+        </ul>
+
+    </div>
+    <script>
+        const openBtn = document.getElementById("sideBarNev");
+        const sidebar = document.getElementById("sidebar");
+        const overlay = document.getElementById("overlay");
+        const closeBtn = document.getElementById("closeSidebar");
+
+        openBtn.addEventListener("click", function (e) {
+            e.preventDefault();
+            sidebar.classList.remove("-translate-x-full");
+            overlay.classList.remove("opacity-0", "invisible");
+        });
+
+        closeBtn.addEventListener("click", function () {
+            sidebar.classList.add("-translate-x-full");
+        });
+
+        overlay.addEventListener("click", function () {
+            sidebar.classList.add("-translate-x-full");
+            overlay.classList.add("opacity-0", "invisible");
+        });
+    </script>
 
 
 
