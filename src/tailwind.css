@@ -1,0 +1,15 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* base layer-এ সরাসরি CSS ব্যবহার করুন */
+@layer base {
+  body {
+    font-family: 'Kalpurush', sans-serif; /* Tailwind @apply ছাড়াই ব্যবহার */
+  }
+
+  /* Custom background color class */
+  .bg-colorss {
+    background-color: #FFE082; /* আপনার পছন্দের হলুদ রঙ */
+  }
+}
