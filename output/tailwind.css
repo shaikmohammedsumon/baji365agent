@@ -9,11 +9,23 @@
 .hidden {
   display: none;
 }
+.h-\[1px\] {
+  height: 1px;
+}
+.h-\[2px\] {
+  height: 2px;
+}
+.h-\[3px\] {
+  height: 3px;
+}
 .h-auto {
   height: auto;
 }
 .h-full {
   height: 100%;
+}
+.w-1\/5 {
+  width: calc(1 / 5 * 100%);
 }
 .w-\[75\%\] {
   width: 75%;
@@ -21,11 +33,23 @@
 .w-\[75\] {
   width: 75;
 }
+.w-\[95\%\] {
+  width: 95%;
+}
 .w-full {
   width: 100%;
 }
 .flex-1 {
   flex: 1;
+}
+.table-fixed {
+  table-layout: fixed;
+}
+.border-collapse {
+  border-collapse: collapse;
+}
+.transform {
+  transform: var(--tw-rotate-x,) var(--tw-rotate-y,) var(--tw-rotate-z,) var(--tw-skew-x,) var(--tw-skew-y,);
 }
 .flex-col {
   flex-direction: column;
@@ -45,12 +69,26 @@
 .rounded-\[5px\] {
   border-radius: 5px;
 }
+.rounded-\[10px\] {
+  border-radius: 10px;
+}
+.rounded-\[15px\] {
+  border-radius: 15px;
+}
 .rounded-full {
   border-radius: calc(infinity * 1px);
+}
+.border {
+  border-style: var(--tw-border-style);
+  border-width: 1px;
 }
 .border-2 {
   border-style: var(--tw-border-style);
   border-width: 2px;
+}
+.border-r {
+  border-right-style: var(--tw-border-style);
+  border-right-width: 1px;
 }
 .border-b {
   border-bottom-style: var(--tw-border-style);
@@ -63,8 +101,23 @@
 .text-center {
   text-align: center;
 }
+.text-left {
+  text-align: left;
+}
+.text-start {
+  text-align: start;
+}
 .text-\[10px\] {
   font-size: 10px;
+}
+.text-\[xl\] {
+  color: xl;
+}
+.last\:border-r-0 {
+  &:last-child {
+    border-right-style: var(--tw-border-style);
+    border-right-width: 0px;
+  }
 }
 @layer base {
   body {
@@ -74,6 +127,26 @@
     background-color: #FFE082;
   }
 }
+@property --tw-rotate-x {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-rotate-y {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-rotate-z {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-skew-x {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-skew-y {
+  syntax: "*";
+  inherits: false;
+}
 @property --tw-border-style {
   syntax: "*";
   inherits: false;
@@ -82,6 +155,11 @@
 @layer properties {
   @supports ((-webkit-hyphens: none) and (not (margin-trim: inline))) or ((-moz-orient: inline) and (not (color:rgb(from red r g b)))) {
     *, ::before, ::after, ::backdrop {
+      --tw-rotate-x: initial;
+      --tw-rotate-y: initial;
+      --tw-rotate-z: initial;
+      --tw-skew-x: initial;
+      --tw-skew-y: initial;
       --tw-border-style: solid;
     }
   }
